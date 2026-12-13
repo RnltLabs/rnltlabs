@@ -76,6 +76,14 @@ const en = {
     intro: 'Projects',
     projects: [
       {
+        title: 'sorty',
+        tag: 'Live',
+        summary:
+          'An AI document assistant, live on iOS, Android, macOS and Windows: scan your mail, then ask your whole folder questions in plain language. Under the hood runs an agentic loop modelled on Claude Code: an EU-hosted LLM (Mistral Large 4) uses native function calling to drive five tools (list, grep, hybrid search, read, view page) that execute on the user\'s device, so documents never land on a server. Every answer cites the exact line in the original, a second LLM-as-judge pass verifies it, and an eval harness of 400 real questions holds wrong answers at 0.5 %. An MCP server also connects Claude and ChatGPT to the local library.',
+        link: 'https://sortyapp.eu/',
+        linkLabel: 'Visit',
+      },
+      {
         title: 'Agentic SEO Harness',
         tag: 'AI workflow',
         summary:
@@ -106,8 +114,8 @@ const en = {
         tag: 'MVP',
         summary:
           'A booking platform for service providers: scheduling, notifications and less admin. React, NestJS, PostgreSQL.',
-        link: 'https://staging.massava.app/',
-        linkLabel: 'Visit',
+        link: undefined,
+        linkLabel: undefined,
       },
     ],
   },
@@ -232,6 +240,14 @@ const de: typeof en = {
     intro: 'Projekte',
     projects: [
       {
+        title: 'sorty',
+        tag: 'Live',
+        summary:
+          'Ein KI-Dokumentenassistent, live auf iOS, Android, macOS und Windows: Post einscannen, dann den ganzen Ordner in normaler Sprache fragen. Dahinter läuft ein agentischer Loop nach dem Vorbild von Claude Code: Ein LLM in der EU (Mistral Large 4) steuert per Function Calling fünf Tools (Liste, Grep, hybride Suche, Lesen, Seite ansehen), die auf dem Gerät laufen, sodass Dokumente nie auf einem Server landen. Jede Antwort zitiert die genaue Zeile im Original, ein zweites LLM prüft sie als Judge, und eine Eval-Harness mit 400 echten Fragen hält die Fehlerquote bei 0,5 %. Ein MCP-Server bindet außerdem Claude und ChatGPT an die lokale Bibliothek an.',
+        link: 'https://sortyapp.eu/',
+        linkLabel: 'Ansehen',
+      },
+      {
         title: 'Agentic SEO Harness',
         tag: 'KI-Workflow',
         summary:
@@ -262,8 +278,8 @@ const de: typeof en = {
         tag: 'MVP',
         summary:
           'Eine Buchungsplattform für Dienstleister: Terminplanung, Benachrichtigungen und weniger Verwaltung. React, NestJS, PostgreSQL.',
-        link: 'https://staging.massava.app/',
-        linkLabel: 'Ansehen',
+        link: undefined,
+        linkLabel: undefined,
       },
     ],
   },
