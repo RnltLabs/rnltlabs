@@ -14,6 +14,7 @@ const gradients = [
   { from: '#8b5cf6', to: '#a855f7' },
   { from: '#3b82f6', to: '#06b6d4' },
   { from: '#f97316', to: '#ef4444' },
+  { from: '#ec4899', to: '#f43f5e' },
 ]
 
 export function Proof() {
@@ -39,7 +40,7 @@ export function Proof() {
               <div
                 className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-[0.06]"
                 style={{
-                  backgroundImage: `linear-gradient(to bottom right, ${gradients[i].from}, ${gradients[i].to})`,
+                  backgroundImage: `linear-gradient(to bottom right, ${gradients[i % gradients.length].from}, ${gradients[i % gradients.length].to})`,
                 }}
               />
               <div className="relative z-10 mb-3 flex flex-wrap items-center gap-3">
