@@ -79,7 +79,8 @@ const en = {
         title: 'sorty',
         tag: 'Live',
         summary:
-          'An AI document assistant, live on iOS, Android, macOS and Windows: scan your mail, then ask your whole folder questions in plain language. Under the hood runs an agentic loop modelled on Claude Code: an EU-hosted LLM (Mistral Large 4) uses native function calling to drive five tools (list, grep, hybrid search, read, view page) that execute on the user\'s device, so documents never land on a server. Every answer cites the exact line in the original, a second LLM-as-judge pass verifies it, and an eval harness of 400 real questions holds wrong answers at 0.5 %. An MCP server also connects Claude and ChatGPT to the local library.',
+          'AI document assistant, live on iOS, Android, macOS and Windows: scan your mail, then ask your whole folder. Built as an agentic loop: an EU-hosted LLM calls five tools (list, grep, hybrid search, read, view page) that run on the device, so documents are stored only there. Every answer cites its source line and passes an LLM-as-judge; eval harness: 0.5 % errors on 400 real questions. Plus an MCP server for Claude and ChatGPT.',
+        logo: '/images/projects/sorty.webp',
         link: 'https://sortyapp.eu/',
         linkLabel: 'Visit',
       },
@@ -243,7 +244,8 @@ const de: typeof en = {
         title: 'sorty',
         tag: 'Live',
         summary:
-          'Ein KI-Dokumentenassistent, live auf iOS, Android, macOS und Windows: Post einscannen, dann den ganzen Ordner in normaler Sprache fragen. Dahinter läuft ein agentischer Loop nach dem Vorbild von Claude Code: Ein LLM in der EU (Mistral Large 4) steuert per Function Calling fünf Tools (Liste, Grep, hybride Suche, Lesen, Seite ansehen), die auf dem Gerät laufen, sodass Dokumente nie auf einem Server landen. Jede Antwort zitiert die genaue Zeile im Original, ein zweites LLM prüft sie als Judge, und eine Eval-Harness mit 400 echten Fragen hält die Fehlerquote bei 0,5 %. Ein MCP-Server bindet außerdem Claude und ChatGPT an die lokale Bibliothek an.',
+          'KI-Dokumentenassistent, live auf iOS, Android, macOS und Windows: Post einscannen, dann den ganzen Ordner fragen. Gebaut als agentischer Loop: Ein LLM in der EU ruft fünf Tools auf (Liste, Grep, hybride Suche, Lesen, Seite ansehen), die auf dem Gerät laufen, die Dokumente liegen nur dort. Jede Antwort zitiert ihre Quellzeile und besteht einen LLM-as-Judge; Eval-Harness: 0,5 % Fehler bei 400 echten Fragen. Dazu ein MCP-Server für Claude und ChatGPT.',
+        logo: '/images/projects/sorty.webp',
         link: 'https://sortyapp.eu/',
         linkLabel: 'Ansehen',
       },

@@ -31,7 +31,7 @@ export function Proof() {
         <div className="space-y-6">
           {p.projects.map((project, i) => {
             // Some projects expose a second link (e.g. a live demo) in addition to `link`.
-            const extra = project as { demo?: string; demoLabel?: string }
+            const extra = project as { demo?: string; demoLabel?: string; logo?: string }
             return (
             <div
               key={project.title}
@@ -44,6 +44,16 @@ export function Proof() {
                 }}
               />
               <div className="relative z-10 mb-3 flex flex-wrap items-center gap-3">
+                {extra.logo && (
+                  <img
+                    src={extra.logo}
+                    alt=""
+                    width={44}
+                    height={44}
+                    loading="lazy"
+                    className="h-11 w-11 rounded-xl shadow-sm"
+                  />
+                )}
                 <h3 className="text-[1.4rem] font-semibold text-foreground">{project.title}</h3>
                 <span className="rounded-full border border-primary bg-primary/5 px-3 py-0.5 text-xs font-medium text-primary">
                   {project.tag}
