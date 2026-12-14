@@ -41,25 +41,25 @@ async function optimizeImages() {
   // Founder image: Generate responsive sizes in WebP
   console.log('2. Optimizing founder image (responsive sizes)...');
   try {
-    const founderOriginal = fs.statSync(`${publicImages}/founder-roman-reinelt.jpg`);
+    const founderOriginal = fs.statSync(`${publicImages}/founder-roman-reinelt-2026.jpg`);
     console.log(`   Original: ${(founderOriginal.size / 1024).toFixed(2)} KB\n`);
 
     // 150px (1x display)
-    await sharp(`${publicImages}/founder-roman-reinelt.jpg`)
+    await sharp(`${publicImages}/founder-roman-reinelt-2026.jpg`)
       .resize(150, 150, { fit: 'cover' })
       .webp({ quality: 85 })
-      .toFile(`${publicImages}/founder-roman-reinelt-150.webp`);
+      .toFile(`${publicImages}/founder-roman-reinelt-2026-150.webp`);
 
-    const founder150 = fs.statSync(`${publicImages}/founder-roman-reinelt-150.webp`);
+    const founder150 = fs.statSync(`${publicImages}/founder-roman-reinelt-2026-150.webp`);
     console.log(`   150px (1x): ${(founder150.size / 1024).toFixed(2)} KB`);
 
     // 300px (2x display)
-    await sharp(`${publicImages}/founder-roman-reinelt.jpg`)
+    await sharp(`${publicImages}/founder-roman-reinelt-2026.jpg`)
       .resize(300, 300, { fit: 'cover' })
       .webp({ quality: 85 })
-      .toFile(`${publicImages}/founder-roman-reinelt-300.webp`);
+      .toFile(`${publicImages}/founder-roman-reinelt-2026-300.webp`);
 
-    const founder300 = fs.statSync(`${publicImages}/founder-roman-reinelt-300.webp`);
+    const founder300 = fs.statSync(`${publicImages}/founder-roman-reinelt-2026-300.webp`);
     console.log(`   300px (2x): ${(founder300.size / 1024).toFixed(2)} KB`);
 
     const totalOptimized = founder150.size + founder300.size;
