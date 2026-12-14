@@ -34,10 +34,10 @@ export function Founder() {
                   <picture>
                     <source
                       type="image/webp"
-                      srcSet="/images/founder-roman-reinelt-2026-150.webp 1x, /images/founder-roman-reinelt-2026-300.webp 2x"
+                      srcSet="/images/founder-roman-reinelt-v2-150.webp 1x, /images/founder-roman-reinelt-v2-300.webp 2x"
                     />
                     <img
-                      src="/images/founder-roman-reinelt-2026.jpg"
+                      src="/images/founder-roman-reinelt-v2.jpg"
                       alt="Roman Reinelt, Founder of RNLT Labs"
                       width="150"
                       height="150"
